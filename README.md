@@ -48,3 +48,17 @@ SHA3-512 commitments for vulnerability reports I sent privately. Each hash cover
 | 2026-12-04 | `10a93fe1c3655d9de9c3b52258435858c21379f08874e26311739f8ef553fa3c8615a0f99140af5031324e81d365b4b796536ea91cb3cd7bb01bd56f6522fbf7` |  |
 | 2026-12-04 | `4502f2754fa418722c174f4874181004f2c081f44ca2cba4669f9c574aab298c7464136e9ec20169fa33354640740a6a5fb001d84df1ecfcdd80d816fdd2b4fd` |  |
 | 2026-12-16 | `188486977a757d68f746f9c5df4a51eea9aa9ae0c4038ff0e44a7a56a6a8d2809a5a9b9f1994a160dae8e4e08872dc365631f78f444a78cf2cf73c7ba86f198b` |  |
+
+## Published
+
+| Date | Gist |
+| --- | --- |
+| 2026-12-29 | [Kyverno: image verification matches the registry host case-sensitively](https://gist.github.com/kanywst/2187eca6290dd8f7ef7270a2b0243f11) |
+| 2026-12-29 | [notation-go: registry scope matched case-sensitively](https://gist.github.com/kanywst/46a9f36bd9feb54011279c5ef8143e1a) |
+| 2026-12-23 | [Karmada: a member cluster's agent can obtain tokens from control-plane Secrets](https://gist.github.com/kanywst/75c06189924c0379ba138fad67725add) |
+| 2026-12-17 | [Flux helm-controller: a HelmRelease can read fields of a HelmRelease in another namespace](https://gist.github.com/kanywst/4cb4b995eba4e43178bbccac1dace601) |
+| 2026-10-07 | [IBM Portieris: registry host matched case-sensitively](https://gist.github.com/kanywst/b534add117ab6fd15f9546e4e417c992) |
+| 2026-10-07 | [Ory Oathkeeper: Decision API matches rules on the undecoded path](https://gist.github.com/kanywst/2d30834ea1b246c46a3c803b349d10ae) |
+| 2026-10-07 | [in-toto-golang: backslash in artifact rule patterns differs from in-toto (Python)](https://gist.github.com/kanywst/8eedfb10cf9082a381356ab06b773e72) |
+| 2026-10-07 | [Casdoor: SCIM not scoped to the admin's organization](https://gist.github.com/kanywst/932db265490b10e2cf51af61643aaa73) |
+| 2026-10-07 | [Casdoor: cross-organization read via the organization parameter](https://gist.github.com/kanywst/1f35d6bef73dbf2cf8424ac8a109dbe6) |
